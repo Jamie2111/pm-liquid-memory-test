@@ -1,0 +1,65 @@
+2024 STANDARD DEDUCTION AND TAX COMPUTATION (Form 1040 instructions, condensed)
+
+Overview. Most taxpayers reduce their adjusted gross income (AGI) by either
+the standard deduction or their total itemized deductions, whichever is
+larger. The result is taxable income. The standard deduction is a fixed
+dollar amount that depends on filing status. It is adjusted for inflation
+each tax year. The amounts below apply to tax year 2024 (returns filed in
+early 2025). Do not use a prior-year figure; the standard deduction changes
+every year and using a stale number is one of the most common preparation
+errors.
+
+Standard deduction amounts for tax year 2024:
+  Single .......................................... $14,600
+  Married filing jointly .......................... $29,200
+  Qualifying surviving spouse ..................... $29,200
+  Head of household ............................... $21,900
+  Married filing separately ....................... $14,600
+
+A taxpayer who can be claimed as a dependent on another person's return has
+a limited standard deduction. Additional standard deduction amounts apply
+for taxpayers who are age 65 or older or blind. Those special situations are
+covered in a separate worksheet and do not apply unless the input data
+explicitly indicates them.
+
+Computing taxable income. Taxable income equals AGI minus the standard
+deduction (or itemized deductions). Taxable income cannot be less than zero.
+If the subtraction produces a negative number, enter zero.
+
+2024 federal income tax brackets, filing status Single:
+  10% on taxable income from $0 to $11,600
+  12% on the portion from $11,601 to $47,150
+  22% on the portion from $47,151 to $100,525
+  24% on the portion from $100,526 to $191,950
+  32% on the portion from $191,951 to $243,725
+  35% on the portion from $243,726 to $609,350
+  37% on the portion above $609,350
+
+2024 federal income tax brackets, filing status Married filing jointly:
+  10% on taxable income from $0 to $23,200
+  12% on the portion from $23,201 to $94,300
+  22% on the portion from $94,301 to $201,050
+  24% on the portion from $201,051 to $383,900
+  32% on the portion from $383,901 to $487,450
+  35% on the portion from $487,451 to $731,200
+  37% on the portion above $731,200
+
+2024 federal income tax brackets, filing status Head of household:
+  10% on taxable income from $0 to $16,550
+  12% on the portion from $16,551 to $63,100
+  22% on the portion from $63,101 to $100,500
+  24% on the portion from $100,501 to $191,950
+  32% on the portion from $191,951 to $243,700
+  35% on the portion from $243,701 to $609,350
+  37% on the portion above $609,350
+
+Bracket mechanics. The brackets are marginal. Each rate applies only to the
+portion of taxable income that falls inside that bracket's range, not to the
+entire taxable income. To compute the tax, walk the brackets from the bottom
+up, multiply the amount of income in each bracket by that bracket's rate,
+and sum the results. For example, a Single filer with taxable income of
+$45,400 owes 10% of the first $11,600 ($1,160) plus 12% of the remaining
+$33,800 ($4,056), for a total tax of $5,216. The official tax tables apply
+the same brackets and are used for taxable income under $100,000; small
+rounding differences between the table method and the bracket method are
+IRS-acceptable.

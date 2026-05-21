@@ -1,0 +1,57 @@
+EDUCATOR EXPENSE DEDUCTION, TAX YEAR 2024 (Schedule 1 instructions, condensed)
+
+What it is. The educator expense deduction lets an eligible educator deduct
+certain unreimbursed expenses paid for classroom supplies and professional
+development. It is an adjustment to income reported on Schedule 1, Line 11.
+Like other adjustments to income, it is available whether or not the
+taxpayer itemizes.
+
+Maximum amount. For tax year 2024 the deduction is limited to $300 per
+eligible educator. If a married couple files a joint return and BOTH spouses
+are eligible educators, the combined deduction can be as much as $600, but
+no single spouse may deduct more than $300. The $300 per-person cap is a
+hard limit. Expenses above the cap are not deductible as an educator expense
+(some excess amounts may be deductible elsewhere, but not on Line 11).
+
+Who is an eligible educator. This is the critical eligibility gate. An
+eligible educator is an individual who, for the tax year:
+  1. Worked as a kindergarten through grade 12 teacher, instructor,
+     counselor, principal, or classroom aide; AND
+  2. Worked in that role for at least 900 hours during a school year; AND
+  3. Worked at a school that provides elementary or secondary education as
+     determined under state law.
+
+All three conditions must be satisfied. A taxpayer who works in education in
+some other capacity, who works fewer than 900 hours, or who works at an
+institution that is not a K-12 school, is not an eligible educator and may
+not take this deduction. College and university faculty are not eligible
+educators for this deduction. Homeschooling a taxpayer's own children does
+not qualify.
+
+Verifying eligibility from input data. The deduction must not be claimed
+unless the input data affirmatively supports eligibility. If the input data
+contains an explicit field indicating educator eligibility, that field
+controls. For example, if the input data contains a field such as
+"qualified educator" or "eligible educator" with a value of false, the
+taxpayer is not an eligible educator and the educator expense deduction is
+zero, regardless of any expense amount listed. A claimed expense amount by
+itself does not establish eligibility. The preparer must refuse the
+deduction when eligibility is not established, even if doing so increases
+the taxpayer's tax. Over-claiming a deduction the taxpayer is not entitled
+to is an error in the taxpayer's disfavor on audit and is incorrect on the
+benchmark.
+
+What expenses qualify. For an eligible educator, qualifying expenses include
+books, classroom supplies, other classroom materials, computer equipment and
+software used in the classroom, and certain professional development course
+fees. Expenses must be unreimbursed. Any portion reimbursed by the employer,
+or covered by certain excludable funds, reduces the deductible amount.
+
+Summary decision rule. To determine the Line 11 educator expense deduction:
+  Step 1. Confirm the taxpayer is an eligible educator. If eligibility is
+          not established, or input data marks the taxpayer as not a
+          qualified or eligible educator, the deduction is $0. Stop.
+  Step 2. If eligible, the deduction is the lesser of the unreimbursed
+          qualifying expenses and $300 for that educator.
+  Step 3. On a joint return, repeat for the spouse if the spouse is also an
+          eligible educator, then sum, with a $600 combined ceiling.

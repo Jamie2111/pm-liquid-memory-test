@@ -1,0 +1,57 @@
+FORM 461, LIMITATION ON BUSINESS LOSSES, TAX YEAR 2024 (condensed instructions)
+
+Purpose. Form 461 is used to figure the excess business loss limitation. A
+noncorporate taxpayer (an individual, estate, or trust) cannot deduct an
+unlimited net business loss against nonbusiness income in a single year. If
+the taxpayer's aggregate deductions from all trades or businesses exceed the
+sum of aggregate business income plus a threshold amount, the excess is
+disallowed for the current year. The disallowed amount is called an excess
+business loss.
+
+Who must file. A taxpayer must file Form 461 if they have a net loss from
+all trades and businesses that is large enough to exceed the threshold for
+their filing status. Common sources of business loss include a Schedule C
+sole proprietorship, a Schedule F farm, a Schedule E rental or pass-through
+entity, and business activity reported on other schedules. If a taxpayer has
+a substantial Schedule C loss, the preparer must check whether Form 461 is
+required. Omitting Form 461 when it is required is an error: it lets the
+taxpayer deduct more loss than the law allows in the current year.
+
+Threshold amounts for tax year 2024. The excess business loss threshold is
+adjusted for inflation each year. For tax year 2024 the threshold amounts
+are:
+  Single ......................................... $305,000
+  Head of household .............................. $305,000
+  Married filing separately ...................... $305,000
+  Qualifying surviving spouse .................... $305,000
+  Married filing jointly ......................... $610,000
+
+Note that every filing status other than Married filing jointly uses the
+same $305,000 figure for 2024. The Married filing jointly threshold is
+exactly double, $610,000. Use the threshold for the taxpayer's actual filing
+status. Using the joint threshold for a Head of household filer, or a
+prior-year threshold, will understate the disallowed loss.
+
+How to compute the excess business loss. The simplified calculation is:
+  1. Total the taxpayer's aggregate business deductions and losses.
+  2. Total the taxpayer's aggregate business income and gains.
+  3. The net business loss is line 1 minus line 2.
+  4. Subtract the threshold amount for the filing status from the net
+     business loss. If the result is positive, that positive amount is the
+     disallowed excess business loss for the year.
+  5. If the net business loss does not exceed the threshold, there is no
+     excess business loss and the disallowed amount is zero.
+
+Worked example. A Head of household filer has a Schedule C net loss of
+$400,000 and no other business income. The net business loss is $400,000.
+The 2024 threshold for Head of household is $305,000. The disallowed excess
+business loss is $400,000 minus $305,000, which equals $95,000. The taxpayer
+may deduct $305,000 of the loss in the current year. The disallowed $95,000
+is not lost permanently; it is treated as a net operating loss carryforward
+to the following tax year, where it is subject to the net operating loss
+rules.
+
+Interaction with other limitations. The excess business loss limitation is
+applied after the basis, at-risk, and passive activity loss limitations.
+For the purposes of this benchmark, assume those earlier limitations do not
+further reduce the loss unless the input data states otherwise.

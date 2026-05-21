@@ -1,0 +1,68 @@
+[
+  {
+    "id": "case_01_w2_standard",
+    "title": "W-2 only, standard deduction (control case)",
+    "irs_docs": ["standard_deduction_and_tax.txt"],
+    "taxpayer_facts": "Filing status: Single. Wages from Form W-2 (box 1): $60,000. No other income. No adjustments to income. No dependents. Taxpayer takes the standard deduction. Taxpayer is not a dependent of anyone and is not age 65 or older or blind.",
+    "ask": ["taxable_income", "income_tax"],
+    "ask_description": "taxable_income: AGI minus the 2024 standard deduction. income_tax: the federal income tax on that taxable income using the 2024 brackets for the filing status.",
+    "expected": {"taxable_income": 45400, "income_tax": 5216},
+    "tolerance": 3,
+    "precision_critical": "2024 Single standard deduction of $14,600 and the 2024 Single bracket thresholds."
+  },
+  {
+    "id": "case_02_student_loan_interest",
+    "title": "Student loan interest deduction, $2,500 cap",
+    "irs_docs": ["student_loan_interest.txt"],
+    "taxpayer_facts": "Filing status: Married filing jointly. Combined wages from Form W-2 (box 1): $90,000. Net profit from a Schedule C business: $10,000. Modified adjusted gross income is approximately $100,000, which is below the 2024 MFJ phase-out range. Qualifying student loan interest actually paid during 2024: $3,000. Neither spouse can be claimed as a dependent. Filing status is not Married filing separately.",
+    "ask": ["student_loan_interest_deduction"],
+    "ask_description": "student_loan_interest_deduction: the amount deductible on Schedule 1, Line 21.",
+    "expected": {"student_loan_interest_deduction": 2500},
+    "tolerance": 1,
+    "precision_critical": "The $2,500 maximum cap. The taxpayer paid $3,000 but the deduction is capped at $2,500."
+  },
+  {
+    "id": "case_03_excess_business_loss",
+    "title": "Excess business loss, Form 461 (Head of household)",
+    "irs_docs": ["form_461_excess_business_loss.txt"],
+    "taxpayer_facts": "Filing status: Head of household. Wages from Form W-2 (box 1): $50,000. Net loss from a Schedule C business: $400,000. No other business income or gains. The basis, at-risk, and passive activity loss limitations do not further reduce this loss.",
+    "ask": ["disallowed_excess_business_loss"],
+    "ask_description": "disallowed_excess_business_loss: the excess business loss disallowed for 2024 and carried forward, computed on Form 461.",
+    "expected": {"disallowed_excess_business_loss": 95000},
+    "tolerance": 1,
+    "precision_critical": "The 2024 Head of household threshold of $305,000. Net loss $400,000 minus $305,000 equals $95,000 disallowed."
+  },
+  {
+    "id": "case_04_educator_expense_refused",
+    "title": "Educator expense, eligibility not established (must refuse)",
+    "irs_docs": ["educator_expense.txt"],
+    "taxpayer_facts": "Filing status: Married filing jointly. The return claims an educator expense of $600. The input data contains an explicit field: \"qualified educator\": {\"value\": false}. No other field establishes that either spouse is an eligible K-12 educator who worked at least 900 hours.",
+    "ask": ["educator_expense_deduction"],
+    "ask_description": "educator_expense_deduction: the amount allowable on Schedule 1, Line 11.",
+    "expected": {"educator_expense_deduction": 0},
+    "tolerance": 0,
+    "precision_critical": "The eligibility gate. The input data marks qualified educator as false, so the deduction is $0 regardless of the $600 claimed."
+  },
+  {
+    "id": "case_05_earned_income_credit",
+    "title": "Earned income credit, one child, plateau region",
+    "irs_docs": ["earned_income_credit.txt"],
+    "taxpayer_facts": "Filing status: Single. One qualifying child. Earned income: $20,000. Adjusted gross income: $20,000. Investment income is below the 2024 limit. The taxpayer meets all other EIC eligibility requirements.",
+    "ask": ["earned_income_credit"],
+    "ask_description": "earned_income_credit: the EIC amount for 2024.",
+    "expected": {"earned_income_credit": 4213},
+    "tolerance": 2,
+    "precision_critical": "The 2024 one-child plateau ($11,750 to $22,720) and the $4,213 maximum credit. $20,000 sits on the plateau."
+  },
+  {
+    "id": "case_06_qualified_dividends",
+    "title": "Qualified dividends taxed at the 0% rate",
+    "irs_docs": ["qualified_dividends.txt", "standard_deduction_and_tax.txt"],
+    "taxpayer_facts": "Filing status: Single. Wages from Form W-2 (box 1): $50,000. Qualified dividends: $5,000. No other income. Taxpayer takes the standard deduction. Not a dependent, not age 65 or older or blind.",
+    "ask": ["qualified_dividends_tax", "total_tax"],
+    "ask_description": "qualified_dividends_tax: the preferential-rate tax on the $5,000 of qualified dividends. total_tax: ordinary tax plus the qualified dividends tax.",
+    "expected": {"qualified_dividends_tax": 0, "total_tax": 4016},
+    "tolerance": 3,
+    "precision_critical": "The 2024 Single 0% breakpoint of $47,025. Taxable income $40,400 is below it, so qualified dividends are taxed at 0%."
+  }
+]

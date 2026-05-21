@@ -1,0 +1,53 @@
+STUDENT LOAN INTEREST DEDUCTION, TAX YEAR 2024 (Schedule 1 instructions, condensed)
+
+What it is. The student loan interest deduction allows an eligible taxpayer
+to deduct interest paid during the year on a qualified student loan. It is
+an adjustment to income, sometimes called an above-the-line deduction. It is
+reported on Schedule 1, Line 21, and it reduces adjusted gross income whether
+or not the taxpayer itemizes. Because it is an adjustment to income rather
+than an itemized deduction, a taxpayer who takes the standard deduction may
+still claim it.
+
+Maximum amount. The maximum student loan interest deduction is $2,500 for
+the year. This dollar cap is a hard ceiling. If the taxpayer paid more than
+$2,500 of qualifying student loan interest during the year, the deduction is
+still limited to $2,500. The excess is not deductible and is not carried
+forward. If the taxpayer paid less than $2,500, the deduction equals the
+actual amount of qualifying interest paid. In short, the deduction is the
+lesser of the interest actually paid and $2,500.
+
+Income phase-out. The deduction is reduced, and eventually eliminated, as
+modified adjusted gross income (MAGI) rises. For tax year 2024 the phase-out
+range is MAGI between $80,000 and $95,000 for filing statuses Single and
+Head of household, and MAGI between $165,000 and $195,000 for Married filing
+jointly. Below the bottom of the range the full deduction (up to the $2,500
+cap) is available. Above the top of the range no deduction is allowed.
+
+Eligibility conditions. To claim the deduction, all of the following must be
+true:
+  1. The taxpayer paid interest on a qualified student loan during the year.
+  2. The taxpayer is legally obligated to pay interest on that loan.
+  3. The filing status is not Married filing separately. A taxpayer who
+     files Married filing separately may not claim this deduction at all.
+  4. The taxpayer (and spouse, if filing jointly) cannot be claimed as a
+     dependent on someone else's return.
+
+The dependency condition. The fourth condition is the one most often handled
+incorrectly. If the taxpayer can be claimed as a dependent on another
+person's return, the student loan interest deduction is not allowed, even if
+every other condition is met. Note carefully: the test is whether the
+taxpayer CAN be claimed as a dependent, not whether anyone actually does
+claim them. When the input data indicates that a taxpayer or spouse is
+possibly a dependent, the preparer must determine whether that person
+actually qualifies as someone else's dependent under the dependency rules.
+If, after the full return is prepared, the person does not meet the tests to
+be a dependent (for example, because the return shows a balance due rather
+than the limited situations in which a dependent's own return is filed), the
+deduction is allowed.
+
+Documentation. Qualifying interest is normally reported to the borrower on
+Form 1098-E. The deduction should be taken only for interest that was
+actually paid during the tax year. If the input data indicates a student
+loan interest figure but also indicates that the interest was not actually
+paid, no deduction is allowed, because the deduction is for interest paid,
+not interest accrued or billed.

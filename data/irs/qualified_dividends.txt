@@ -1,0 +1,59 @@
+QUALIFIED DIVIDENDS AND CAPITAL GAIN TAX WORKSHEET, TAX YEAR 2024 (condensed)
+
+Why a worksheet exists. Qualified dividends and net long-term capital gains
+are taxed at preferential rates that are lower than the ordinary income tax
+rates. When a return includes qualified dividends or net long-term capital
+gains, the tax is not computed by simply applying the ordinary brackets to
+total taxable income. Instead, the Qualified Dividends and Capital Gain Tax
+Worksheet splits taxable income into two stacks: the ordinary-income portion,
+taxed at the regular bracket rates, and the preferential-rate portion, taxed
+at 0%, 15%, or 20%.
+
+Preferential rate breakpoints for tax year 2024. The rate that applies to
+qualified dividends and net long-term capital gains depends on the taxpayer's
+total taxable income measured against these 2024 breakpoints:
+
+  Filing status Single:
+    0% rate applies while taxable income is at or below ........ $47,025
+    15% rate applies while taxable income is at or below ....... $518,900
+    20% rate applies to amounts above ......................... $518,900
+
+  Filing status Married filing jointly:
+    0% rate applies while taxable income is at or below ........ $94,050
+    15% rate applies while taxable income is at or below ....... $583,750
+    20% rate applies to amounts above ......................... $583,750
+
+  Filing status Head of household:
+    0% rate applies while taxable income is at or below ........ $63,000
+    15% rate applies while taxable income is at or below ....... $551,350
+    20% rate applies to amounts above ......................... $551,350
+
+The stacking rule. The preferential-rate income is treated as sitting on top
+of the ordinary-income portion. To find the rate on the qualified dividends
+and long-term gains, start from the taxpayer's total taxable income. If total
+taxable income is at or below the 0% breakpoint for the filing status, then
+all of the qualified dividends and long-term gains are taxed at 0%. If total
+taxable income is above the 0% breakpoint, the portion of preferential income
+that falls below the breakpoint is taxed at 0% and the portion above it is
+taxed at 15% (or 20% above the higher breakpoint).
+
+Computing the total tax. The worksheet produces the total tax as the sum of:
+  - the ordinary tax, computed by applying the regular 2024 brackets to the
+    ordinary-income portion of taxable income (total taxable income minus
+    the qualified dividends and net long-term capital gains); plus
+  - the preferential-rate tax on the qualified dividends and long-term gains,
+    computed at 0%, 15%, or 20% according to the stacking rule above.
+
+Worked example. A Single filer has wages of $50,000 and qualified dividends
+of $5,000. AGI is $55,000. After the 2024 Single standard deduction of
+$14,600, total taxable income is $40,400. Because $40,400 is at or below the
+2024 Single 0% breakpoint of $47,025, all $5,000 of qualified dividends is
+taxed at 0%, so the preferential-rate tax is $0. The ordinary-income portion
+is $40,400 minus $5,000, which is $35,400. Applying the 2024 Single brackets
+to $35,400 gives 10% of $11,600 ($1,160) plus 12% of $23,800 ($2,856), a
+total ordinary tax of $4,016. The total tax is $4,016 plus $0, which equals
+$4,016.
+
+IRS-acceptable rounding. The worksheet performs several intermediate steps.
+Small rounding differences of a dollar or two between a worksheet result and
+a tax-table result are IRS-acceptable and should not be treated as errors.

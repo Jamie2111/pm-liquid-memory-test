@@ -1,0 +1,56 @@
+EARNED INCOME CREDIT, TAX YEAR 2024 (Form 1040 instructions, condensed)
+
+What it is. The earned income credit (EIC) is a refundable credit for
+working taxpayers with low to moderate income. Because it is refundable, it
+can reduce tax below zero and produce a refund. The amount of the credit
+depends on the taxpayer's earned income, adjusted gross income (AGI), filing
+status, and the number of qualifying children.
+
+The credit curve. For each combination of filing status and number of
+qualifying children, the EIC follows a three-part curve as earned income
+rises:
+  1. Phase-in. From zero earnings up to the "earned income amount," the
+     credit increases with each dollar earned.
+  2. Plateau. From the earned income amount up to the phase-out threshold,
+     the credit stays flat at its maximum value for that category.
+  3. Phase-out. Above the phase-out threshold, the credit decreases as
+     income rises, reaching zero at the completed phase-out amount.
+
+In the phase-out range the credit is computed against the larger of earned
+income and AGI, so a taxpayer cannot increase the credit by understating one
+of those figures.
+
+Tax year 2024 parameters, one qualifying child:
+  Maximum credit ...................................... $4,213
+  Earned income amount (where the maximum is reached) . $11,750
+  Phase-out threshold, Single or Head of household .... $22,720
+  Phase-out threshold, Married filing jointly ......... $29,640
+  Completed phase-out, Single or Head of household .... $49,084
+  Completed phase-out, Married filing jointly ......... $56,004
+
+How to read these numbers. For a Single or Head of household taxpayer with
+exactly one qualifying child in 2024:
+  - If earned income and AGI are both at least $11,750 and both at most
+    $22,720, the taxpayer is on the plateau and the credit is the maximum,
+    $4,213.
+  - If earned income is below $11,750, the credit is in the phase-in range
+    and is less than $4,213.
+  - If the larger of earned income and AGI is above $22,720, the credit is
+    in the phase-out range and is less than $4,213, reaching $0 at $49,084.
+
+Worked example. A Single filer has one qualifying child, earned income of
+$20,000, and AGI of $20,000. Both figures are at least $11,750 and at most
+$22,720, so the taxpayer is on the plateau. The earned income credit is the
+maximum for one child in 2024, which is $4,213.
+
+Other categories. For reference, the 2024 maximum credit is $632 with no
+qualifying children, $4,213 with one qualifying child, $6,960 with two
+qualifying children, and $7,830 with three or more qualifying children. The
+earned income amounts, phase-out thresholds, and completed phase-out amounts
+differ for each category; use the row that matches the number of qualifying
+children on the return.
+
+Investment income limit. A taxpayer with investment income above the 2024
+limit of $11,600 cannot claim the EIC at all, regardless of earned income.
+Assume investment income is below this limit unless the input data states
+otherwise.
